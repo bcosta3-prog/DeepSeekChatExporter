@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <domain-config cleartextTrafficPermitted="false">
+        <domain includeSubdomains="true">deepseek.com</domain>
+        <domain includeSubdomains="true">chat.deepseek.com</domain>
+        <domain includeSubdomains="true">www.deepseek.com</domain>
+        <pin-set expiration="2026-12-31">
+            <pin digest="SHA-256">DR0Gpd4Pbm6uwcjbOXvXkJ+RpBGTI0Fk3zXyJFx7tIc=</pin>
+            <pin digest="SHA-256">k2v657W2HqyBvDajSfYX9Ztp+M52F+7/y/70O4B8o4E=</pin>
+        </pin-set>
+    </domain-config>
+    <debug-overrides>
+        <trust-anchors>
+            <certificates src="system" />
+            <certificates src="user" />
+        </trust-anchors>
+    </debug-overrides>
+</network-security-config>
